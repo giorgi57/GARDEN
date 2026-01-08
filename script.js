@@ -1,13 +1,13 @@
 // 1. ყვავილების ბაზა
 const flowers = [
-    { id: 1, name: "წითელი ვარდები", price: 60, img: "images/1.jpg" },
-    { id: 2, name: "თეთრი ლილიები", price: 45, img: "images/1.jpg" },
-    { id: 3, name: "ეგზოტიკური მიქსი", price: 95, img: "images/1.jpg" },
-    { id: 4, name: "მზიანი ტიტები", price: 35, img: "images/1.jpg" },
-    { id: 5, name: "ლურჯი ჰორტენზია", price: 70, img: "images/1.jpg" },
-    { id: 6, name: "მწვანე ოაზისი", price: 50, img: "images/1.jpg" },
-    { id: 7, name: "მწვანე ოაზისი", price: 50, img: "images/1.jpg" },
-    { id: 7, name: "მწვანე ოაზისი", price: 50, img: "images/1.jpg" },
+    { id: 1, name: "წითელი ვარდები", price: 10, img: "images/1.jpg" },
+    { id: 2, name: "თეთრი ლილიები", price: 10, img: "images/2.png" },
+    { id: 3, name: "ეგზოტიკური მიქსი", price: 10, img: "images/3.jpeg" },
+    { id: 4, name: "მზიანი ტიტები", price: 10, img: "images/4.jpg" },
+    { id: 5, name: "ლურჯი ჰორტენზია", price: 10, img: "images/5.png" },
+    { id: 6, name: "მწვანე ოაზისი", price: 10, img: "images/6.png" },
+    { id: 7, name: "წითელი ვარდი", price: 10, img: "images/1.jpg" },
+    { id: 7, name: "თეთრი ვარდი", price: 10, img: "images/1.jpg" },
 ];
 
 let cart = [];
